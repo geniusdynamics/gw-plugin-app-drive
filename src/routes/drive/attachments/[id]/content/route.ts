@@ -1,16 +1,16 @@
 import { recordDownload } from "../../../../../system/lib/drive/activity";
 import { eq } from "drizzle-orm";
-import { getDb } from "@mailflare/plugin-sdk/host/db";
-import { messageAttachments } from "@mailflare/plugin-sdk/host/db/schema";
-import { getEnv } from "@mailflare/plugin-sdk/host/lib/cloudflare";
-import { requireSessionUser } from "@mailflare/plugin-sdk/host/lib/api/auth";
-import { assessStoredAttachment, getAttachmentForUser } from "@mailflare/plugin-sdk/host/lib/email/attachments";
+import { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { messageAttachments } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { getEnv } from "@genius/workspace-plugin-sdk/host/lib/cloudflare";
+import { requireSessionUser } from "@genius/workspace-plugin-sdk/host/lib/api/auth";
+import { assessStoredAttachment, getAttachmentForUser } from "@genius/workspace-plugin-sdk/host/lib/email/attachments";
 import { driveAccessError } from "../../../../../system/lib/drive/auth";
 import { streamDriveFile } from "../../../../../system/lib/drive/content";
-import { getInlineContentType } from "@mailflare/plugin-sdk/host/lib/http/content-type";
-import type { DriveRow } from "@mailflare/plugin-sdk/host/lib/drive/types";
+import { getInlineContentType } from "@genius/workspace-plugin-sdk/host/lib/http/content-type";
+import type { DriveRow } from "@genius/workspace-plugin-sdk/host/lib/drive/types";
 import type { DriveItemParams } from "../../../items/[id]/types";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
 
 /** Streams an email attachment for the Drive preview, with range support and a CSP that lets PDFs render. */
 async function getHandler(request: Request, { params }: DriveItemParams) {

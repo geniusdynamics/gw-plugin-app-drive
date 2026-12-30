@@ -1,11 +1,11 @@
 import { and, desc, eq, inArray, isNotNull, isNull, notInArray } from "drizzle-orm";
-import { getDb } from "@mailflare/plugin-sdk/host/db";
-import { messageAttachments, messages } from "@mailflare/plugin-sdk/host/db/schema";
-import { DRAFT_FILTER_PARAMS, draftsVisibleTo } from "@mailflare/plugin-sdk/host/lib/email/draft-access";
-import { hasMailboxPermission, listAccessibleMailboxes } from "@mailflare/plugin-sdk/host/lib/mailboxes/access";
+import { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { messageAttachments, messages } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { DRAFT_FILTER_PARAMS, draftsVisibleTo } from "@genius/workspace-plugin-sdk/host/lib/email/draft-access";
+import { hasMailboxPermission, listAccessibleMailboxes } from "@genius/workspace-plugin-sdk/host/lib/mailboxes/access";
 import { driveTypesCondition } from "./categories";
 import type { DriveCategory } from "./categories";
-import type { DriveItemDto } from "@mailflare/plugin-sdk/host/lib/drive/types";
+import type { DriveItemDto } from "@genius/workspace-plugin-sdk/host/lib/drive/types";
 
 type Db = ReturnType<typeof getDb>;
 const MAX_ATTACHMENTS = 500;

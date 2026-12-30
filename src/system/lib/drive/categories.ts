@@ -1,6 +1,6 @@
 import { like, or, sql } from "drizzle-orm";
 import type { AnyColumn, SQL } from "drizzle-orm";
-import { driveItems } from "@mailflare/plugin-sdk/host/db/schema";
+import { driveItems } from "@genius/workspace-plugin-sdk/host/db/schema";
 
 import { isDriveCategory } from "./category-names";
 import type { DriveCategory } from "./category-names";

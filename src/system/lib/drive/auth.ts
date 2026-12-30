@@ -1,9 +1,9 @@
 import { NextResponse } from "next/server";
-import { recordAccessDenied } from "@mailflare/plugin-sdk/host/lib/activity/record";
-import { getDb } from "@mailflare/plugin-sdk/host/db";
-import { getEnv } from "@mailflare/plugin-sdk/host/lib/cloudflare";
-import { requireSessionUser } from "@mailflare/plugin-sdk/host/lib/api/auth";
-import { hasValidSessionMutationOrigin } from "@mailflare/plugin-sdk/host/lib/auth/origin";
+import { recordAccessDenied } from "@genius/workspace-plugin-sdk/host/lib/activity/record";
+import { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { getEnv } from "@genius/workspace-plugin-sdk/host/lib/cloudflare";
+import { requireSessionUser } from "@genius/workspace-plugin-sdk/host/lib/api/auth";
+import { hasValidSessionMutationOrigin } from "@genius/workspace-plugin-sdk/host/lib/auth/origin";
 
 /** Drive is a per-user app an admin can switch off; every Drive API goes through authorizeDrive. */
 export function driveAccessError(user: { driveEnabled: boolean } | null | undefined) {

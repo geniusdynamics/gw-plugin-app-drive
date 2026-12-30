@@ -1,13 +1,13 @@
-import { recordActivity } from "@mailflare/plugin-sdk/host/lib/activity/record";
+import { recordActivity } from "@genius/workspace-plugin-sdk/host/lib/activity/record";
 import { eq } from "drizzle-orm";
 import { NextResponse } from "next/server";
-import { driveItems, driveUploadParts } from "@mailflare/plugin-sdk/host/db/schema";
+import { driveItems, driveUploadParts } from "@genius/workspace-plugin-sdk/host/db/schema";
 import { authorizeDrive } from "../../../../system/lib/drive/auth";
-import { getDriveItem, getDriveRole, toDriveItemDtos } from "@mailflare/plugin-sdk/host/lib/drive/access";
-import { canEditDrive, DRIVE_MAX_PARTS, DRIVE_PART_BYTES, driveObjectKey } from "@mailflare/plugin-sdk/host/lib/drive/utils";
-import { resolveUploadedRequest } from "@mailflare/plugin-sdk/host/lib/uploads/direct";
+import { getDriveItem, getDriveRole, toDriveItemDtos } from "@genius/workspace-plugin-sdk/host/lib/drive/access";
+import { canEditDrive, DRIVE_MAX_PARTS, DRIVE_PART_BYTES, driveObjectKey } from "@genius/workspace-plugin-sdk/host/lib/drive/utils";
+import { resolveUploadedRequest } from "@genius/workspace-plugin-sdk/host/lib/uploads/direct";
 import type { DriveItemParams } from "../../items/[id]/types";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
 
 async function loadPending(request: Request, params: DriveItemParams["params"]) {
 	const { id } = await params;

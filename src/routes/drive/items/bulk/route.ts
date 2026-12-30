@@ -1,12 +1,12 @@
 import { inArray } from "drizzle-orm";
 import { NextResponse } from "next/server";
-import { driveItems } from "@mailflare/plugin-sdk/host/db/schema";
+import { driveItems } from "@genius/workspace-plugin-sdk/host/db/schema";
 import { authorizeDrive } from "../../../../system/lib/drive/auth";
-import { deleteDriveItems, getDriveChain, getDriveItem, getDriveRole } from "@mailflare/plugin-sdk/host/lib/drive/access";
-import { canEditDrive } from "@mailflare/plugin-sdk/host/lib/drive/utils";
-import type { DriveRow } from "@mailflare/plugin-sdk/host/lib/drive/types";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
-import { recordActivity } from "@mailflare/plugin-sdk/host/lib/activity/record";
+import { deleteDriveItems, getDriveChain, getDriveItem, getDriveRole } from "@genius/workspace-plugin-sdk/host/lib/drive/access";
+import { canEditDrive } from "@genius/workspace-plugin-sdk/host/lib/drive/utils";
+import type { DriveRow } from "@genius/workspace-plugin-sdk/host/lib/drive/types";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
+import { recordActivity } from "@genius/workspace-plugin-sdk/host/lib/activity/record";
 
 const MAX_BULK_ITEMS = 200;
 

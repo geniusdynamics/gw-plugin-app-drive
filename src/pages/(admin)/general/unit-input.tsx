@@ -1,6 +1,6 @@
-import { AlertTriangle } from "@mailflare/plugin-sdk/host/components/icons";
-import { Input, Tooltip } from "@mailflare/plugin-sdk/host/design-system";
-import { cn } from "@mailflare/plugin-sdk/host/lib/utils";
+import { AlertTriangle } from "@genius/workspace-plugin-sdk/host/components/icons";
+import { Input, Tooltip } from "@genius/workspace-plugin-sdk/host/design-system";
+import { cn } from "@genius/workspace-plugin-sdk/host/lib/utils";
 import type { UnitInputProps } from "./types";
 
 /**

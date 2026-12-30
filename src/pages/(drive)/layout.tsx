@@ -1,25 +1,25 @@
 "use client";
 
-import { SkipToContent } from "@mailflare/plugin-sdk/host/components/skip-to-content";
+import { SkipToContent } from "@genius/workspace-plugin-sdk/host/components/skip-to-content";
 import { Suspense } from "react";
-import { AuthGuard } from "@mailflare/plugin-sdk/host/components/auth/auth-guard";
-import { ComposeProvider } from "@mailflare/plugin-sdk/host/components/compose/compose-context";
-import { FloatingComposer } from "@mailflare/plugin-sdk/host/components/compose/floating-composer";
-import { useAssistantPanel } from "@mailflare/plugin-sdk/host/components/agent/use-assistant-panel";
-import { AssistantOpenContext } from "@mailflare/plugin-sdk/host/components/agent/assistant-open-state";
-import { SettingsModal } from "@mailflare/plugin-sdk/host/components/settings/settings-modal";
-import { LicenseIndicator } from "@mailflare/plugin-sdk/host/components/license-indicator";
-import { MailSearchProvider } from "@mailflare/plugin-sdk/host/components/mail-search/mail-search-context";
-import { MailboxProvider } from "@mailflare/plugin-sdk/host/components/mailbox-provider";
-import { MailboxSelector } from "@mailflare/plugin-sdk/host/components/mailbox-selector";
-import { SidebarAside, MobileMenuButton } from "@mailflare/plugin-sdk/host/components/sidebar-aside";
-import { SidebarHeader } from "@mailflare/plugin-sdk/host/components/sidebar-header";
-import { SidebarResizeBoundary } from "@mailflare/plugin-sdk/host/components/sidebar-resize-boundary";
-import { SidebarProvider, useSidebar } from "@mailflare/plugin-sdk/host/components/sidebar-state";
-import { ShortcutsProvider } from "@mailflare/plugin-sdk/host/components/shortcuts";
+import { AuthGuard } from "@genius/workspace-plugin-sdk/host/components/auth/auth-guard";
+import { ComposeProvider } from "@genius/workspace-plugin-sdk/host/components/compose/compose-context";
+import { FloatingComposer } from "@genius/workspace-plugin-sdk/host/components/compose/floating-composer";
+import { useAssistantPanel } from "@genius/workspace-plugin-sdk/host/components/agent/use-assistant-panel";
+import { AssistantOpenContext } from "@genius/workspace-plugin-sdk/host/components/agent/assistant-open-state";
+import { SettingsModal } from "@genius/workspace-plugin-sdk/host/components/settings/settings-modal";
+import { LicenseIndicator } from "@genius/workspace-plugin-sdk/host/components/license-indicator";
+import { MailSearchProvider } from "@genius/workspace-plugin-sdk/host/components/mail-search/mail-search-context";
+import { MailboxProvider } from "@genius/workspace-plugin-sdk/host/components/mailbox-provider";
+import { MailboxSelector } from "@genius/workspace-plugin-sdk/host/components/mailbox-selector";
+import { SidebarAside, MobileMenuButton } from "@genius/workspace-plugin-sdk/host/components/sidebar-aside";
+import { SidebarHeader } from "@genius/workspace-plugin-sdk/host/components/sidebar-header";
+import { SidebarResizeBoundary } from "@genius/workspace-plugin-sdk/host/components/sidebar-resize-boundary";
+import { SidebarProvider, useSidebar } from "@genius/workspace-plugin-sdk/host/components/sidebar-state";
+import { ShortcutsProvider } from "@genius/workspace-plugin-sdk/host/components/shortcuts";
 import { DriveNav } from "./drive-nav";
-import { RouteTitle } from "@mailflare/plugin-sdk/host/components/route-title";
-import { AppPageGate } from "@mailflare/plugin-sdk/host/plugins/app-page-gate";
+import { RouteTitle } from "@genius/workspace-plugin-sdk/host/components/route-title";
+import { AppPageGate } from "@genius/workspace-plugin-sdk/host/plugins/app-page-gate";
 
 function DriveFrame({ children }: { children: React.ReactNode }) {
 	const { mobile, toggle } = useSidebar();

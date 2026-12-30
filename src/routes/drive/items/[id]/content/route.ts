@@ -1,9 +1,9 @@
 import { recordDownload } from "../../../../../system/lib/drive/activity";
 import { authorizeDrive } from "../../../../../system/lib/drive/auth";
-import { getDriveItem, getDriveRole } from "@mailflare/plugin-sdk/host/lib/drive/access";
+import { getDriveItem, getDriveRole } from "@genius/workspace-plugin-sdk/host/lib/drive/access";
 import { streamDriveFile } from "../../../../../system/lib/drive/content";
 import type { DriveItemParams } from "../types";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
 
 async function getHandler(request: Request, { params }: DriveItemParams) {
 	const { id } = await params;

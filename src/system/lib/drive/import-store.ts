@@ -1,13 +1,13 @@
 import { and, asc, eq, inArray, isNull, or, sql } from "drizzle-orm";
-import type { getDb } from "@mailflare/plugin-sdk/host/db";
-import { driveItems, driveShares } from "@mailflare/plugin-sdk/host/db/schema";
-import { chunk, SELECT_CHUNK, STATEMENTS_PER_BATCH } from "@mailflare/plugin-sdk/host/lib/calendar/import-store-utils";
-import { newId } from "@mailflare/plugin-sdk/host/lib/ids";
-import { collisionCandidates, collisionPattern, importName, NESTED_TOO_DEEPLY, planImportFile } from "@mailflare/plugin-sdk/host/lib/drive/import-utils";
+import type { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { driveItems, driveShares } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { chunk, SELECT_CHUNK, STATEMENTS_PER_BATCH } from "@genius/workspace-plugin-sdk/host/lib/calendar/import-store-utils";
+import { newId } from "@genius/workspace-plugin-sdk/host/lib/ids";
+import { collisionCandidates, collisionPattern, importName, NESTED_TOO_DEEPLY, planImportFile } from "@genius/workspace-plugin-sdk/host/lib/drive/import-utils";
 import type { ImportFileInput, ImportFileOutcome, ImportFolderResult } from "./import-store-types";
-import type { KnownDriveItem } from "@mailflare/plugin-sdk/host/lib/drive/import-types";
-import type { DriveRow } from "@mailflare/plugin-sdk/host/lib/drive/types";
-import { canEditDrive, DRIVE_MAX_DEPTH, DRIVE_MAX_FILE_BYTES } from "@mailflare/plugin-sdk/host/lib/drive/utils";
+import type { KnownDriveItem } from "@genius/workspace-plugin-sdk/host/lib/drive/import-types";
+import type { DriveRow } from "@genius/workspace-plugin-sdk/host/lib/drive/types";
+import { canEditDrive, DRIVE_MAX_DEPTH, DRIVE_MAX_FILE_BYTES } from "@genius/workspace-plugin-sdk/host/lib/drive/utils";
 
 type Db = ReturnType<typeof getDb>;
 

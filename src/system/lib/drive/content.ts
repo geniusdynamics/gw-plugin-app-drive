@@ -1,6 +1,6 @@
-import { getInlineContentType } from "@mailflare/plugin-sdk/host/lib/http/content-type";
-import { driveContentDisposition, driveObjectKey } from "@mailflare/plugin-sdk/host/lib/drive/utils";
-import type { DriveRow } from "@mailflare/plugin-sdk/host/lib/drive/types";
+import { getInlineContentType } from "@genius/workspace-plugin-sdk/host/lib/http/content-type";
+import { driveContentDisposition, driveObjectKey } from "@genius/workspace-plugin-sdk/host/lib/drive/utils";
+import type { DriveRow } from "@genius/workspace-plugin-sdk/host/lib/drive/types";
 
 /** Parses a single `bytes=` range. Returns null when absent or unusable (multi-range is served whole), "invalid" when unsatisfiable. */
 export function parseByteRange(header: string | null, size: number): { start: number; end: number } | "invalid" | null {

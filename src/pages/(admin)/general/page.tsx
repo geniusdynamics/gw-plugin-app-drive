@@ -2,11 +2,11 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import toast from "react-hot-toast";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
-import { PageHeader, Section, SectionGroup, SettingRow, Skeleton, Switch } from "@mailflare/plugin-sdk/host/design-system";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
+import { PageHeader, Section, SectionGroup, SettingRow, Skeleton, Switch } from "@genius/workspace-plugin-sdk/host/design-system";
 import { loadSettings, saveSettings } from "./api";
 import { UnitInput } from "./unit-input";
-import { ActivitySwitches } from "@mailflare/plugin-sdk/host/components/activity/activity-switches";
+import { ActivitySwitches } from "@genius/workspace-plugin-sdk/host/components/activity/activity-switches";
 
 export default function DriveSettingsPage() {
 	const { t } = useLanguage();

@@ -1,16 +1,16 @@
 import { and, desc, eq, isNotNull, isNull, or } from "drizzle-orm";
 import { NextResponse } from "next/server";
-import { driveItems, driveShares } from "@mailflare/plugin-sdk/host/db/schema";
-import { newId } from "@mailflare/plugin-sdk/host/lib/ids";
+import { driveItems, driveShares } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { newId } from "@genius/workspace-plugin-sdk/host/lib/ids";
 import { authorizeDrive } from "../../../system/lib/drive/auth";
-import { getDriveChain, getDriveItem, getDriveRole, toDriveItemDtos, withoutTrashedAncestors } from "@mailflare/plugin-sdk/host/lib/drive/access";
-import { canEditDrive, normalizeDriveName, toDriveCrumbs } from "@mailflare/plugin-sdk/host/lib/drive/utils";
+import { getDriveChain, getDriveItem, getDriveRole, toDriveItemDtos, withoutTrashedAncestors } from "@genius/workspace-plugin-sdk/host/lib/drive/access";
+import { canEditDrive, normalizeDriveName, toDriveCrumbs } from "@genius/workspace-plugin-sdk/host/lib/drive/utils";
 import { driveTypesCondition, parseDriveCategories } from "../../../system/lib/drive/categories";
 import { listDriveAttachments } from "../../../system/lib/drive/attachments";
-import { getDriveStorageLimit, getDriveStorageUsed } from "@mailflare/plugin-sdk/host/lib/drive/storage";
-import type { DriveRole } from "@mailflare/plugin-sdk/host/lib/drive/types";
-import { containsLike } from "@mailflare/plugin-sdk/host/db/sql";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
+import { getDriveStorageLimit, getDriveStorageUsed } from "@genius/workspace-plugin-sdk/host/lib/drive/storage";
+import type { DriveRole } from "@genius/workspace-plugin-sdk/host/lib/drive/types";
+import { containsLike } from "@genius/workspace-plugin-sdk/host/db/sql";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
 
 async function getHandler(request: Request) {
 	const auth = await authorizeDrive(request);

@@ -1,12 +1,12 @@
 import { eq } from "drizzle-orm";
 import { NextResponse } from "next/server";
-import { driveItems } from "@mailflare/plugin-sdk/host/db/schema";
+import { driveItems } from "@genius/workspace-plugin-sdk/host/db/schema";
 import { authorizeDrive } from "../../../../system/lib/drive/auth";
-import { deleteDriveItems, getDriveItem, getDriveRole, toDriveItemDtos } from "@mailflare/plugin-sdk/host/lib/drive/access";
-import { canEditDrive, normalizeDriveName } from "@mailflare/plugin-sdk/host/lib/drive/utils";
+import { deleteDriveItems, getDriveItem, getDriveRole, toDriveItemDtos } from "@genius/workspace-plugin-sdk/host/lib/drive/access";
+import { canEditDrive, normalizeDriveName } from "@genius/workspace-plugin-sdk/host/lib/drive/utils";
 import type { DriveItemParams } from "./types";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
-import { recordActivity } from "@mailflare/plugin-sdk/host/lib/activity/record";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
+import { recordActivity } from "@genius/workspace-plugin-sdk/host/lib/activity/record";
 
 /** Rename, move to trash or restore. */
 async function patchHandler(request: Request, { params }: DriveItemParams) {

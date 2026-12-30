@@ -1,15 +1,15 @@
-import { recordActivity } from "@mailflare/plugin-sdk/host/lib/activity/record";
+import { recordActivity } from "@genius/workspace-plugin-sdk/host/lib/activity/record";
 import { and, eq } from "drizzle-orm";
 import { NextResponse } from "next/server";
-import { driveItems } from "@mailflare/plugin-sdk/host/db/schema";
-import { newId } from "@mailflare/plugin-sdk/host/lib/ids";
+import { driveItems } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { newId } from "@genius/workspace-plugin-sdk/host/lib/ids";
 import { authorizeDrive } from "../../../../../../system/lib/drive/auth";
-import { toDriveItemDtos } from "@mailflare/plugin-sdk/host/lib/drive/access";
-import { getDriveStorageLimit, getDriveStorageUsed } from "@mailflare/plugin-sdk/host/lib/drive/storage";
-import { DRIVE_MAX_FILE_BYTES, normalizeDriveName } from "@mailflare/plugin-sdk/host/lib/drive/utils";
-import { getAttachmentForUser } from "@mailflare/plugin-sdk/host/lib/email/attachments";
+import { toDriveItemDtos } from "@genius/workspace-plugin-sdk/host/lib/drive/access";
+import { getDriveStorageLimit, getDriveStorageUsed } from "@genius/workspace-plugin-sdk/host/lib/drive/storage";
+import { DRIVE_MAX_FILE_BYTES, normalizeDriveName } from "@genius/workspace-plugin-sdk/host/lib/drive/utils";
+import { getAttachmentForUser } from "@genius/workspace-plugin-sdk/host/lib/email/attachments";
 import type { SaveToDriveRouteParams } from "./types";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
 
 /** The user's Drive item that already points at this attachment's object, if any. */
 async function findSavedItem(db: Parameters<typeof toDriveItemDtos>[0], ownerId: string, r2Key: string) {

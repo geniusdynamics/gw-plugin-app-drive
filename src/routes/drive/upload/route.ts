@@ -1,14 +1,14 @@
-import { recordActivity } from "@mailflare/plugin-sdk/host/lib/activity/record";
+import { recordActivity } from "@genius/workspace-plugin-sdk/host/lib/activity/record";
 import { NextResponse } from "next/server";
 import { and, desc, eq, isNotNull, isNull, lt } from "drizzle-orm";
-import { driveItems, driveUploadParts } from "@mailflare/plugin-sdk/host/db/schema";
-import { newId } from "@mailflare/plugin-sdk/host/lib/ids";
+import { driveItems, driveUploadParts } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { newId } from "@genius/workspace-plugin-sdk/host/lib/ids";
 import { authorizeDrive } from "../../../system/lib/drive/auth";
-import { getDriveItem, getDriveRole, toDriveItemDtos } from "@mailflare/plugin-sdk/host/lib/drive/access";
-import { getDriveStorageLimit, getDriveStorageUsed } from "@mailflare/plugin-sdk/host/lib/drive/storage";
-import { isVercelRuntime } from "@mailflare/plugin-sdk/host/lib/runtime";
-import { canEditDrive, DRIVE_MAX_FILE_BYTES, DRIVE_MAX_PARTS, DRIVE_PART_BYTES, DRIVE_UPLOAD_RESUME_MS, DRIVE_VERCEL_PART_BYTES, driveObjectKey, normalizeDriveName } from "@mailflare/plugin-sdk/host/lib/drive/utils";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
+import { getDriveItem, getDriveRole, toDriveItemDtos } from "@genius/workspace-plugin-sdk/host/lib/drive/access";
+import { getDriveStorageLimit, getDriveStorageUsed } from "@genius/workspace-plugin-sdk/host/lib/drive/storage";
+import { isVercelRuntime } from "@genius/workspace-plugin-sdk/host/lib/runtime";
+import { canEditDrive, DRIVE_MAX_FILE_BYTES, DRIVE_MAX_PARTS, DRIVE_PART_BYTES, DRIVE_UPLOAD_RESUME_MS, DRIVE_VERCEL_PART_BYTES, driveObjectKey, normalizeDriveName } from "@genius/workspace-plugin-sdk/host/lib/drive/utils";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
 
 /** Unfinished uploads that count against the signed-in user's storage, whoever started them. */
 async function getHandler(request: Request) {

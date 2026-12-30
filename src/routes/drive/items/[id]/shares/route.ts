@@ -1,12 +1,12 @@
-import { recordActivity } from "@mailflare/plugin-sdk/host/lib/activity/record";
+import { recordActivity } from "@genius/workspace-plugin-sdk/host/lib/activity/record";
 import { and, eq } from "drizzle-orm";
 import { NextResponse } from "next/server";
-import { driveShares, users } from "@mailflare/plugin-sdk/host/db/schema";
-import { newId } from "@mailflare/plugin-sdk/host/lib/ids";
+import { driveShares, users } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { newId } from "@genius/workspace-plugin-sdk/host/lib/ids";
 import { authorizeDrive } from "../../../../../system/lib/drive/auth";
-import { getDriveItem } from "@mailflare/plugin-sdk/host/lib/drive/access";
+import { getDriveItem } from "@genius/workspace-plugin-sdk/host/lib/drive/access";
 import type { DriveItemParams } from "../types";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
 
 async function loadOwnedItem(request: Request, params: DriveItemParams["params"], mutation: boolean) {
 	const { id } = await params;

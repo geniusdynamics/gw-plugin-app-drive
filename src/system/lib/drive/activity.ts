@@ -1,4 +1,4 @@
-import { recordActivity } from "@mailflare/plugin-sdk/host/lib/activity/record";
+import { recordActivity } from "@genius/workspace-plugin-sdk/host/lib/activity/record";
 
 /**
  * Logs one line for one real download: the file was asked for as a download and sent from its first byte. Previews,

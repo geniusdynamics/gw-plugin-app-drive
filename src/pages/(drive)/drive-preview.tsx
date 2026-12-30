@@ -1,8 +1,8 @@
 "use client";
 
 import type { MouseEvent } from "react";
-import { Download } from "@mailflare/plugin-sdk/host/components/icons";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
+import { Download } from "@genius/workspace-plugin-sdk/host/components/icons";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
 import { canPreview } from "./drive-utils";
 
 export function DrivePreviewBody({ src, downloadHref, onDownload, contentType, name }: { src: string; downloadHref: string; onDownload?: (event: MouseEvent) => void; contentType: string; name: string }) {

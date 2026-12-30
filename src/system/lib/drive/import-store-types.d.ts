@@ -1,4 +1,4 @@
-import type { ImportFilePlan } from "@mailflare/plugin-sdk/host/lib/drive/import-types";
+import type { ImportFilePlan } from "@genius/workspace-plugin-sdk/host/lib/drive/import-types";
 
 export type ImportFolderResult = {
 	/** `path.join("/")` to the folder's id. */

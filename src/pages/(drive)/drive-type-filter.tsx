@@ -3,8 +3,8 @@
 import { useState } from "react";
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import clsx from "clsx";
-import { Check, ListFilter } from "@mailflare/plugin-sdk/host/components/icons";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
+import { Check, ListFilter } from "@genius/workspace-plugin-sdk/host/components/icons";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
 import { DRIVE_CATEGORIES } from "../../system/lib/drive/category-names";
 import type { DriveCategory } from "../../system/lib/drive/category-names";
 

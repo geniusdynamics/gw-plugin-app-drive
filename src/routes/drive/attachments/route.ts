@@ -1,13 +1,13 @@
-import { recordActivity } from "@mailflare/plugin-sdk/host/lib/activity/record";
+import { recordActivity } from "@genius/workspace-plugin-sdk/host/lib/activity/record";
 import { eq, inArray } from "drizzle-orm";
 import { NextResponse } from "next/server";
-import { getDb } from "@mailflare/plugin-sdk/host/db";
-import { messageAttachments, messages } from "@mailflare/plugin-sdk/host/db/schema";
+import { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { messageAttachments, messages } from "@genius/workspace-plugin-sdk/host/db/schema";
 import { authorizeDrive } from "../../../system/lib/drive/auth";
-import { getMailboxAccessLevel, hasMailboxPermission } from "@mailflare/plugin-sdk/host/lib/mailboxes/access";
-import { deleteUnreferencedObjects } from "@mailflare/plugin-sdk/host/lib/drive/shared-objects";
-import { isOthersDraft } from "@mailflare/plugin-sdk/host/lib/email/draft-access";
-import { appGate } from "@mailflare/plugin-sdk/host/lib/apps/gate";
+import { getMailboxAccessLevel, hasMailboxPermission } from "@genius/workspace-plugin-sdk/host/lib/mailboxes/access";
+import { deleteUnreferencedObjects } from "@genius/workspace-plugin-sdk/host/lib/drive/shared-objects";
+import { isOthersDraft } from "@genius/workspace-plugin-sdk/host/lib/email/draft-access";
+import { appGate } from "@genius/workspace-plugin-sdk/host/lib/apps/gate";
 
 const MAX_BULK = 200;
 

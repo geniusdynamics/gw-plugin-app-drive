@@ -1,10 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
-import { Tooltip } from "@mailflare/plugin-sdk/host/components/ui/tooltip";
-import { getAvatarColorStyle } from "@mailflare/plugin-sdk/host/lib/avatar-colors";
-import type { DriveItemDto } from "@mailflare/plugin-sdk/host/lib/drive/types";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
+import { Tooltip } from "@genius/workspace-plugin-sdk/host/components/ui/tooltip";
+import { getAvatarColorStyle } from "@genius/workspace-plugin-sdk/host/lib/avatar-colors";
+import type { DriveItemDto } from "@genius/workspace-plugin-sdk/host/lib/drive/types";
 
 /** Owner's profile picture (or a coloured initial), with "me" or their name on hover. */
 export function DriveOwnerAvatar({ item }: { item: Pick<DriveItemDto, "ownerId" | "ownerName" | "ownerHasAvatar" | "role"> }) {

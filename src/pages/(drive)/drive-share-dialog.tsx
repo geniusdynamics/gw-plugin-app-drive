@@ -2,14 +2,14 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import toast from "react-hot-toast";
-import { Copy, Link2, X } from "@mailflare/plugin-sdk/host/components/icons";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
-import { Button } from "@mailflare/plugin-sdk/host/components/ui/button";
-import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@mailflare/plugin-sdk/host/components/ui/dialog";
-import { Input } from "@mailflare/plugin-sdk/host/components/ui/input";
-import { authFetch } from "@mailflare/plugin-sdk/host/lib/auth/client";
-import type { DriveItemDto, DriveShareDto, DriveShareRole } from "@mailflare/plugin-sdk/host/lib/drive/types";
-import { Select } from "@mailflare/plugin-sdk/host/components/ui/select";
+import { Copy, Link2, X } from "@genius/workspace-plugin-sdk/host/components/icons";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
+import { Button } from "@genius/workspace-plugin-sdk/host/components/ui/button";
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@genius/workspace-plugin-sdk/host/components/ui/dialog";
+import { Input } from "@genius/workspace-plugin-sdk/host/components/ui/input";
+import { authFetch } from "@genius/workspace-plugin-sdk/host/lib/auth/client";
+import type { DriveItemDto, DriveShareDto, DriveShareRole } from "@genius/workspace-plugin-sdk/host/lib/drive/types";
+import { Select } from "@genius/workspace-plugin-sdk/host/components/ui/select";
 import { createDriveReadTracker } from "./drive-reads";
 
 const selectClass = "h-10 text-sm";

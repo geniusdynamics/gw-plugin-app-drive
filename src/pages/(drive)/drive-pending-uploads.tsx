@@ -1,11 +1,11 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
-import { Button, List, ListRow } from "@mailflare/plugin-sdk/host/design-system";
-import { authFetch } from "@mailflare/plugin-sdk/host/lib/auth/client";
-import { formatDriveSize } from "@mailflare/plugin-sdk/host/lib/drive/utils";
-import type { DrivePendingUpload } from "@mailflare/plugin-sdk/host/lib/drive/types";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
+import { Button, List, ListRow } from "@genius/workspace-plugin-sdk/host/design-system";
+import { authFetch } from "@genius/workspace-plugin-sdk/host/lib/auth/client";
+import { formatDriveSize } from "@genius/workspace-plugin-sdk/host/lib/drive/utils";
+import type { DrivePendingUpload } from "@genius/workspace-plugin-sdk/host/lib/drive/types";
 import { DRIVE_STORAGE_EVENT } from "./drive-events";
 
 /**

@@ -1,8 +1,8 @@
 import { and, inArray, isNotNull, lte } from "drizzle-orm";
-import { getDb } from "@mailflare/plugin-sdk/host/db";
-import { driveItems, messageAttachments } from "@mailflare/plugin-sdk/host/db/schema";
-import { deleteDriveItems } from "@mailflare/plugin-sdk/host/lib/drive/access";
-import { deleteUnreferencedObjects } from "@mailflare/plugin-sdk/host/lib/drive/shared-objects";
+import { getDb } from "@genius/workspace-plugin-sdk/host/db";
+import { driveItems, messageAttachments } from "@genius/workspace-plugin-sdk/host/db/schema";
+import { deleteDriveItems } from "@genius/workspace-plugin-sdk/host/lib/drive/access";
+import { deleteUnreferencedObjects } from "@genius/workspace-plugin-sdk/host/lib/drive/shared-objects";
 
 export const DRIVE_TRASH_RETENTION_DAYS = 30;
 const BATCH_SIZE = 100;
